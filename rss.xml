@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pulsa Start</title>
+    <link>https://davbol12.github.io/p12-boldor-david/</link>
+    <description>Historia y curiosidades de las videoconsolas</description>
+    <language>es-es</language>
+    <lastBuildDate>Sun, 20 Dec 2026 13:20:00 +0100</lastBuildDate>
+    <atom:link href="https://davbol12.github.io/p12-boldor-david/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Por qué la Game Boy ganó a la Game Gear</title>
+      <link>https://davbol12.github.io/p12-boldor-david/entradas/gameboy-20-12-26.html</link>
+      <guid>https://davbol12.github.io/p12-boldor-david/entradas/gameboy-20-12-26.html</guid>
+      <pubDate>Sun, 20 Dec 2026 13:20:00 +0100</pubDate>
+      <description>Tenía peor pantalla pero las pilas duraban mucho más</description>
+    </item>
+
+    <item>
+      <title>Primera entrada</title>
+      <link>https://davbol12.github.io/p12-boldor-david/entradas/primeraentrada-20-12-26.html</link>
+      <guid>https://davbol12.github.io/p12-boldor-david/entradas/primeraentrada-20-12-26.html</guid>
+      <pubDate>Sun, 20 Dec 2026 13:10:00 +0100</pubDate>
+      <description>De qué se va a hablar en este blog</description>
+    </item>
+  </channel>
+</rss>

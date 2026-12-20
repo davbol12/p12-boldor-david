@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>Pulsa Start</title>
+  <id>https://davbol12.github.io/p12-boldor-david/</id>
+  <link href="https://davbol12.github.io/p12-boldor-david/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://davbol12.github.io/p12-boldor-david/" rel="alternate" type="text/html"/>
+  <updated>2026-12-20T13:20:00+01:00</updated>
+  <author>
+    <name>David</name>
+  </author>
+
+  <entry>
+    <title>Por qué la Game Boy ganó a la Game Gear</title>
+    <id>https://davbol12.github.io/p12-boldor-david/entradas/gameboy-20-12-26.html</id>
+    <link href="https://davbol12.github.io/p12-boldor-david/entradas/gameboy-20-12-26.html"/>
+    <updated>2026-12-20T13:20:00+01:00</updated>
+    <summary>Tenía peor pantalla pero las pilas duraban mucho más.</summary>
+  </entry>
+
+  <entry>
+    <title>Primera entrada</title>
+    <id>https://davbol12.github.io/p12-boldor-david/entradas/primeraentrada-20-12-26.html</id>
+    <link href="https://davbol12.github.io/p12-boldor-david/entradas/primeraentrada-20-12-26.html"/>
+    <updated>2026-12-20T13:10:00+01:00</updated>
+    <summary>De qué se va a hablar en este blog</summary>
+  </entry>
+</feed>
