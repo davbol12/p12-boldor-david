@@ -5,8 +5,16 @@
     <link>https://davbol12.github.io/p12-boldor-david/</link>
     <description>Historia y curiosidades de las videoconsolas</description>
     <language>es-es</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:20:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 +0100</lastBuildDate>
     <atom:link href="https://davbol12.github.io/p12-boldor-david/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Por qué la PlayStation 2 vendió tanto</title>
+      <link>https://davbol12.github.io/p12-boldor-david/entradas/playstation2-26-12-26.html</link>
+      <guid>https://davbol12.github.io/p12-boldor-david/entradas/playstation2-26-12-26.html</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <description>También servía para ver películas en DVD</description>
+    </item>
 
     <item>
       <title>Por qué la Game Boy ganó a la Game Gear</title>
